@@ -29,7 +29,9 @@ main a:hover, footer a:hover { text-decoration-color: currentColor; }
 .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
 
 /* Banner: navigation + header */
-.banner { background: var(--banner); color: var(--on-banner); }
+.banner { color: var(--on-banner); background-color: var(--banner);
+          /* fine diagonal lines, faint white on the grey */
+          background-image: repeating-linear-gradient(45deg, rgba(255,255,255,0.07) 0 1px, transparent 1px 7px); }
 nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; gap: 12px; }
 nav .brand { font-weight: 600; font-size: 20px; color: var(--on-banner); }
 nav .brand:hover { text-decoration: none; }
